@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "4",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-15,
+"features": [
+{ "type": "Feature", "properties": { "route_id": 4, "route_name": "Ligne 4 - Jaune", "headsign": "Station Berri-UQAM", "shape_id": 40025, "ct": 0, "service_id": "25N" }, "geometry": { "type": "MultiLineString", "coordinates": [ [ [ -73.522098103352519, 45.52488903144878 ], [ -73.533127099276996, 45.512428040812502 ], [ -73.561013094611397, 45.515190033959932 ] ] ] } },
+{ "type": "Feature", "properties": { "route_id": 4, "route_name": "Ligne 4 - Jaune", "headsign": "Station Longueuil-Université de Sherbrooke -Zone B", "shape_id": 40024, "ct": 0, "service_id": "25N" }, "geometry": { "type": "MultiLineString", "coordinates": [ [ [ -73.561013094611397, 45.515190033959932 ], [ -73.533127099276996, 45.512428040812502 ], [ -73.522098103352519, 45.52488903144878 ] ] ] } }
+]
+}
